@@ -82,3 +82,45 @@ Key focus areas include:
 
 ## 🏗 Architecture
 
+The project follows a modular and scalable architecture:
+
+- **Component-based design** → reusable UI components  
+- **Custom hooks** → separation of logic and UI  
+- **Type definitions** → maintain type safety  
+- **Utility functions** → pure, testable logic  
+- **Testing layer** → ensures reliability  
+
+---
+
+## 🧪 Testing
+
+This project uses **Vitest** and **React Testing Library**.
+
+Testing focuses on user behavior rather than implementation details.
+
+### Covered areas:
+- Task creation, update, and deletion  
+- Column transitions (Todo → Done)  
+- Filtering and search logic  
+- Component rendering and accessibility  
+- Keyboard interactions  
+
+```bash
+npm test
+npm run test:coverage
+
+on: [push, pull_request]
+jobs:
+  ci:
+    runs-on: ubuntu-latest
+    steps:
+      - run: npm ci
+      - run: npm run lint
+      - run: npm test
+      - run: npm run build
+
+git clone https://github.com/Z200-WEB/team-task-board.git
+cd team-task-board
+
+npm install
+npm run dev
